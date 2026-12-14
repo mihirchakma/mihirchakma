@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:00B4D8,100:00C853&height=230&section=header&text=Mihir%20Chakma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%7C%20Applied%20IT%20Undergraduate&descAlignY=55&descSize=20" alt="Mihir Chakma header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:00B4D8,100:00C853&height=230&section=header&text=Mihir%20Chakma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%7C%20Applied%20IT%20Graduate&descAlignY=55&descSize=20" alt="Mihir Chakma header"/>
 
 <img src="https://github.com/mihirchakma.png?size=150" width="150" alt="Mihir Chakma" style="border-radius:50%"/>
 
@@ -115,8 +115,9 @@ I am currently strengthening my backend engineering skills while exploring **Rus
 
 <div align="center">
 
-<a href="https://github.com/anuraghazra/github-readme-stats"><img alt="mihirchakma's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=mihirchakma&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="mihirchakma's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=mihirchakma&langs_count=8&layout=compact&theme=radical&hide_border=true&bg_color=1F222E&title_color=2f80ed&icon_color=F8D866&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
+<a href="https://github-stats-extended.vercel.app/frontend/"><img alt="mihirchakma's Top Languages" src="https://github-stats-extended.vercel.app/api?username=mihirchakma&rank_icon=github&show_icons=true&include_all_commits=true&theme=buefy"/></a>
+
+<a href="https://github-stats-extended.vercel.app/frontend/"><img alt="mihirchakma's Github Stats" src="https://github-stats-extended.vercel.app/api/top-langs?username=mihirchakma&hide_progress=true&langs_count=12&theme=moltack"/></a> 
 
 </div>
 
@@ -124,7 +125,7 @@ I am currently strengthening my backend engineering skills while exploring **Rus
 
 <div align="center">
 
-[![Mihir's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mihirchakma&theme=react-dark&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
++ ![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mihirchakma&theme=react-dark)
 
 </div>
 
@@ -135,7 +136,7 @@ I am currently strengthening my backend engineering skills while exploring **Rus
 ```text
 [■■■■■■■■░░] Backend Engineering
 [■■■■■■■░░░] Software Architecture
-[■■■■■■░░░░] Rust Programming
+[■■■■■░░░░░] Rust Programming
 [■■■■■■░░░░] Data Structures & Algorithms
 [■■■■■░░░░░] AI and Machine Learning
 ```
